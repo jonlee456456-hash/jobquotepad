@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Quote Pad Pro</title>
+<meta name="description" content="Job Quote Pad Pro: your logo on quotes, a saved price list, and one-click quote to invoice. $19 once, no subscription.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2c230,#1d1a10);--ink:light-dark(#141414,#f3efe2);--paper:light-dark(#fffdf6,#2a261a);--muted:light-dark(#5b5646,#b9b29c)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:clamp(24px,5vw,56px) 16px}
+.card{background:var(--paper);border-radius:6px;padding:clamp(20px,4vw,36px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 8px}ul{padding-left:20px}
+.price{font-size:40px;font-weight:800;margin:16px 0 4px}.small{font-size:14px;color:var(--muted)}
+a.buy{display:inline-flex;align-items:center;min-height:48px;background:var(--ink);color:var(--paper);padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;margin:12px 0}
+a{color:var(--ink)}a:focus-visible{outline:3px solid #c62d1f;outline-offset:2px}
+</style>
+<script src="config.js"></script>
+</head>
+<body>
+<main><div class="card">
+  <h1>Job Quote Pad Pro</h1>
+  <p>The free tool stays free. Pro adds what you'd otherwise do by hand every week:</p>
+  <ul>
+    <li>Your logo at the top of every quote</li>
+    <li>A saved price list, so common items are one tap</li>
+    <li>Turn an accepted quote into an invoice</li>
+    <li>Keep and reopen past quotes</li>
+  </ul>
+  <div class="price">$19 once</div>
+  <p class="small">No subscription, no account with us. Pre-order: Pro is in development. If it hasn't shipped within 60 days of your order, you get a full refund.</p>
+  <a class="buy" id="buy" href="./" hidden>Pre-order Pro</a>
+  <p id="soon">Pre-orders open soon.</p>
+  <p><a href="./">Back to the free quote tool</a></p>
+</div></main>
+<script>
+{const u=(window.JQP||{}).proUrl;if(u&&/^https:\/\//.test(u)){const b=document.getElementById('buy');b.href=u;b.hidden=false;document.getElementById('soon').hidden=true}
+const t=(window.JQP||{}).cfToken;if(t){const s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon=JSON.stringify({token:t});document.body.append(s)}}
+</script>
+</body>
+</html>

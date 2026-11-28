@@ -1,0 +1,42 @@
+# Operations log
+
+Read this first in any new session. Newest entries on top.
+
+## Capabilities (audited 2026-11-28)
+
+| Can do here | Cannot do without you |
+|---|---|
+| Write/test code, run Node, Git, Python | Create accounts (GitHub, Lemon Squeezy, analytics) |
+| Real-browser testing (Playwright) | Accept terms, verify identity, set up payouts |
+| Web research | Post on Reddit/social, send email |
+| Publish private claude.ai artifacts | Spend money (budget $0) |
+| Write GitHub Actions that run 24/7 once pushed | Push to GitHub (no `gh` CLI, no login on this PC) |
+
+Secrets: none exist yet. When they do, they live only in GitHub repo secrets or the payment
+provider's dashboard — never in this repo, never in logs. This file lists *where* a secret is, never its value.
+
+| Secret | Where it lives |
+|---|---|
+| (none yet) | |
+
+## Decisions
+
+- 2026-11-28 — Picked quote tool (scorecard in PLAN.md). Fallback: spreadsheet templates.
+- 2026-11-28 — Static site, no backend, no database: $0 and nothing to break or secure.
+- 2026-11-28 — Pro is a pre-order/waitlist link first; build Pro features only after ≥10 Pro clicks.
+- 2026-11-28 — No agent swarm or dashboard until there is real traffic/sales data to act on.
+
+## Experiments
+
+| ID | Hypothesis | Metric | Start | Result |
+|---|---|---|---|---|
+| E1 | Trades will click "Get Pro" on a free quote tool | Pro clicks / visits ≥ 2% over 30 days | at launch | pending |
+| E2 | Trade-specific landing pages pull search traffic | organic visits to /plumbing etc. after 60 days | at launch | pending |
+
+## Next steps
+
+1. Owner: create GitHub account + repo `jobquotepad`, push this folder (commands in LAUNCH.md).
+2. Owner: create Lemon Squeezy (or Gumroad) $19 "Job Quote Pad Pro (pre-order)" product, paste link into `site/config.js`.
+3. Owner: create free Cloudflare Web Analytics site, paste token into `site/config.js`.
+4. Owner: post the drafts in `marketing/outreach.md` (one per week, follow each subreddit's rules).
+5. Claude (next session): read analytics + sales, update ledger and experiments, decide build/kill.

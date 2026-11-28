@@ -1,0 +1,23 @@
+# Uptime check every 6 hours. A failed run makes GitHub email the repo owner (default notification setting).
+# Emergency stop: Actions tab -> monitor -> "Disable workflow"; to take the site down, Settings -> Pages -> Unpublish.
+name: monitor
+on:
+  schedule: [{ cron: "17 */6 * * *" }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pages respond and contain the app
+        env: { SITE: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" }
+        run: |
+          for p in "" plumbing/ hvac/ electrical/ painting/ pro.html sitemap.xml; do
+            for try in 1 2 3; do
+              if curl -fsS --max-time 20 "$SITE/$p" -o page; then break; fi
+              [ "$try" = 3 ] && { echo "DOWN: $SITE/$p"; exit 1; }
+              sleep 30
+            done
+          done
+          curl -fsS --max-time 20 "$SITE/" | grep -q 'id="pRows"' || { echo "Home page is up but the quote tool is missing"; exit 1; }
+          echo "All pages up"
