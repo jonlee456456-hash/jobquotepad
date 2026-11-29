@@ -42,6 +42,6 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 
 1. ~~Owner: GitHub account, repo, Pages~~ — done 2026-11-29.
 2. Owner: create Lemon Squeezy (or Gumroad) $19 "Job Quote Pad Pro (pre-order)" product, paste link into `site/config.js`.
-3. Owner: create free Cloudflare Web Analytics site, paste token into `site/config.js`.
+3. ~~Owner: Cloudflare Web Analytics~~ — done 2026-11-29 (token in site/config.js; public value, not a secret). First 2-3 visits on 2026-11-29 are Claude's tests.
 4. Owner: post the drafts in `marketing/outreach.md` (one per week, follow each subreddit's rules).
 5. Claude (next session): read analytics + sales, update ledger and experiments, decide build/kill.
