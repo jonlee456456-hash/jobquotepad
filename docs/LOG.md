@@ -19,6 +19,11 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 |---|---|
 | (none yet) | |
 
+## Live
+
+- Site: https://jonlee456456-hash.github.io/jobquotepad/ (live 2026-11-29, all 9 URLs 200, tested in browser)
+- Repo: https://github.com/jonlee456456-hash/jobquotepad — push to `main` deploys; `monitor` checks every 6h.
+
 ## Decisions
 
 - 2026-11-28 — Picked quote tool (scorecard in PLAN.md). Fallback: spreadsheet templates.
@@ -35,7 +40,7 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 
 ## Next steps
 
-1. Owner: create GitHub account + repo `jobquotepad`, push this folder (commands in LAUNCH.md).
+1. ~~Owner: GitHub account, repo, Pages~~ — done 2026-11-29.
 2. Owner: create Lemon Squeezy (or Gumroad) $19 "Job Quote Pad Pro (pre-order)" product, paste link into `site/config.js`.
 3. Owner: create free Cloudflare Web Analytics site, paste token into `site/config.js`.
 4. Owner: post the drafts in `marketing/outreach.md` (one per week, follow each subreddit's rules).
