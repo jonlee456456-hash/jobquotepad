@@ -24,6 +24,10 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 - Site: https://jonlee456456-hash.github.io/jobquotepad/ (live 2026-11-29, all 9 URLs 200, tested in browser)
 - Repo: https://github.com/jonlee456456-hash/jobquotepad — push to `main` deploys; `monitor` checks every 6h.
 
+## Checks
+
+- 2026-11-29 — Site up (pages 200). Couldn't read Search Console, Gumroad or Cloudflare: app browser signed out of all three. Under 1 day since launch.
+
 ## Decisions
 
 - 2026-11-28 — Picked quote tool (scorecard in PLAN.md). Fallback: spreadsheet templates.
