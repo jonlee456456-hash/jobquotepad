@@ -21,13 +21,10 @@ Everything else is built and tested. These steps need your identity, so only you
 Cloudflare dashboard → Web Analytics → Add site → copy the token → paste into `site/config.js` as `cfToken`
 → commit and push. (Deploys automatically.)
 
-## 3. Open Pro pre-orders (validation, $0 upfront)
+## 3. Pro waitlist — done 2026-11-29
 
-1. Sign up at Lemon Squeezy (handles sales tax as merchant of record) or Gumroad.
-2. Product: "Job Quote Pad Pro (pre-order)", $19, digital. Description: copy from `site/pro.html`.
-3. **Decide and approve the refund promise** on `site/pro.html` ("full refund if not shipped within 60 days").
-   Change or delete it before going live if you don't want that commitment.
-4. Paste the checkout link into `site/config.js` as `proUrl` → commit and push.
+Gumroad draft product "Job Quote Pad Pro" ($19, not published) with its waitlist form on `site/pro.html`.
+Nobody is charged. When Pro is built: connect a Gumroad payout method, upload Pro, publish, email the waitlist.
 
 ## 4. Marketing
 
