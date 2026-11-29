@@ -2,5 +2,5 @@
 // Leave empty to hide the Pro button / skip analytics.
 window.JQP = {
   proUrl: '',  // Lemon Squeezy or Gumroad checkout link for "Job Quote Pad Pro (pre-order)"
-  cfToken: ''  // Cloudflare Web Analytics site token
+  cfToken: '1478d75c62484b698fb99702e4323a93'  // Cloudflare Web Analytics site token
 };
