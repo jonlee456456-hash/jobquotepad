@@ -34,6 +34,26 @@ If you want a quick way to lay that out, I built a free one-page tool for it (no
 https://jonlee456456-hash.github.io/jobquotepad/plumbing/ (or https://jonlee456456-hash.github.io/jobquotepad/hvac/). Made it myself; free, no login. Happy to add trade-specific things
 (trip charge defaults, flat-rate lines) if people tell me what they use.
 
+## 4. AlternativeTo listing (alternativeto.net → Add application)
+
+- **Name:** Job Quote Pad
+- **URL:** https://jonlee456456-hash.github.io/jobquotepad/
+- **Short description:** Free job quote builder for tradespeople. No sign-up, no subscription.
+- **Description:**
+  Write a clean job quote in a couple of minutes in your browser. Add line items, split labour from
+  materials, apply a material markup, sales tax and a deposit, and see the total update as you type.
+  Print or save as PDF, or copy the quote as text to send by message. Quotes are saved only in your
+  browser; nothing is uploaded and there is no account. Templates for handyman, plumbing, HVAC,
+  electrical and painting jobs.
+- **License / pricing:** Free (an optional paid Pro add-on is planned)
+- **Platforms:** Online / Web
+- **Tags:** quote, estimate, invoice, contractor, handyman, small business
+- **Alternative to:** Joist, Invoice Simple, Jobber
+
+## Not allowed
+
+- r/Handyman: no advertising (checked by owner 2026-11-29). Don't post there, including "helpful" replies with the link.
+
 ## Tracking
 
 Log each post here with date, community, link, and visits that week (from analytics).
