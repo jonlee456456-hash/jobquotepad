@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Job Quote Pad: yellow carbon estimate pad with a red QUOTE stamp -->
+  <rect width="512" height="512" rx="96" fill="#f2c230"/>
+  <!-- pad shadow -->
+  <rect x="122" y="92" width="280" height="348" rx="18" fill="#141414" opacity=".18" transform="translate(10 12)"/>
+  <!-- pad sheet -->
+  <rect x="122" y="92" width="280" height="348" rx="18" fill="#fffdf6" stroke="#141414" stroke-width="14"/>
+  <!-- binding strip -->
+  <rect x="122" y="92" width="280" height="56" rx="18" fill="#141414"/>
+  <rect x="122" y="128" width="280" height="20" fill="#141414"/>
+  <circle cx="186" cy="120" r="9" fill="#f2c230"/><circle cx="262" cy="120" r="9" fill="#f2c230"/><circle cx="338" cy="120" r="9" fill="#f2c230"/>
+  <!-- line items -->
+  <g stroke="#141414" stroke-width="14" stroke-linecap="round">
+    <line x1="164" y1="200" x2="300" y2="200"/>
+    <line x1="164" y1="248" x2="270" y2="248"/>
+    <line x1="164" y1="296" x2="290" y2="296"/>
+  </g>
+  <g stroke="#141414" stroke-width="14" stroke-linecap="round" opacity=".35">
+    <line x1="330" y1="200" x2="360" y2="200"/>
+    <line x1="330" y1="248" x2="360" y2="248"/>
+    <line x1="330" y1="296" x2="360" y2="296"/>
+  </g>
+  <!-- total rule -->
+  <line x1="164" y1="340" x2="360" y2="340" stroke="#141414" stroke-width="8"/>
+  <!-- red stamp -->
+  <g transform="rotate(-12 330 390)">
+    <rect x="248" y="352" width="168" height="72" rx="10" fill="#fffdf6" stroke="#c62d1f" stroke-width="10"/>
+    <text x="332" y="401" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="38" fill="#c62d1f" letter-spacing="1">QUOTE</text>
+  </g>
+</svg>
