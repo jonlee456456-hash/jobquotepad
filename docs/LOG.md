@@ -43,5 +43,5 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 1. ~~Owner: GitHub account, repo, Pages~~ — done 2026-11-29.
 2. ~~Pro validation~~ — done 2026-11-29 as a Gumroad **waitlist** (draft product "Job Quote Pad Pro", $19, gumroad.com/products/nweizu, not published, no payout account yet). Form on /pro.html — owner test signup worked 2026-11-29 (that 1 signup is the owner; exclude it from E1). Signups: Gumroad → Audience/Followers. To sell later: owner connects payout, Claude builds Pro + uploads it, then publish.
 3. ~~Owner: Cloudflare Web Analytics~~ — done 2026-11-29 (token in site/config.js; public value, not a secret). First 2-3 visits on 2026-11-29 are Claude's tests.
-4. Owner: post the drafts in `marketing/outreach.md` (one per week, follow each subreddit's rules).
+4. Marketing: AlternativeTo listing submitted 2026-11-29 (https://alternativeto.net/software/job-quote-pad/, awaiting review). r/Handyman bans ads. Next: Google Search Console (owner sends verification file), then r/SideProject.
 5. Claude (next session): read analytics + sales, update ledger and experiments, decide build/kill.

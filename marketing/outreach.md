@@ -60,3 +60,4 @@ Log each post here with date, community, link, and visits that week (from analyt
 
 | Date | Community | Link | Visits that week |
 |---|---|---|---|
+| 2026-11-29 | AlternativeTo (listing, alt. to Joist/Invoice Simple/Jobber/Housecall Pro/Invoice2go) | https://alternativeto.net/software/job-quote-pad/ | pending review — check in 1 week |
