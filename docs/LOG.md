@@ -28,20 +28,20 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 
 - 2026-11-28 — Picked quote tool (scorecard in PLAN.md). Fallback: spreadsheet templates.
 - 2026-11-28 — Static site, no backend, no database: $0 and nothing to break or secure.
-- 2026-11-28 — Pro is a pre-order/waitlist link first; build Pro features only after ≥10 Pro clicks.
+- 2026-11-29 — Pro validated by Gumroad waitlist (no charge, no refund promise, no payout account needed). Build Pro only after ≥10 signups.
 - 2026-11-28 — No agent swarm or dashboard until there is real traffic/sales data to act on.
 
 ## Experiments
 
 | ID | Hypothesis | Metric | Start | Result |
 |---|---|---|---|---|
-| E1 | Trades will click "Get Pro" on a free quote tool | Pro clicks / visits ≥ 2% over 30 days | at launch | pending |
+| E1 | Trades want Pro enough to leave an email | waitlist signups ÷ tool visits ≥ 2% over 30 days (kill/pivot if < 0.5%) | 2026-11-29 | running |
 | E2 | Trade-specific landing pages pull search traffic | organic visits to /plumbing etc. after 60 days | at launch | pending |
 
 ## Next steps
 
 1. ~~Owner: GitHub account, repo, Pages~~ — done 2026-11-29.
-2. Owner: create Lemon Squeezy (or Gumroad) $19 "Job Quote Pad Pro (pre-order)" product, paste link into `site/config.js`.
+2. ~~Pro validation~~ — done 2026-11-29 as a Gumroad **waitlist** (draft product "Job Quote Pad Pro", $19, gumroad.com/products/nweizu, not published, no payout account yet). Form on /pro.html. Signups: Gumroad → Audience/Followers. To sell later: owner connects payout, Claude builds Pro + uploads it, then publish.
 3. ~~Owner: Cloudflare Web Analytics~~ — done 2026-11-29 (token in site/config.js; public value, not a secret). First 2-3 visits on 2026-11-29 are Claude's tests.
 4. Owner: post the drafts in `marketing/outreach.md` (one per week, follow each subreddit's rules).
 5. Claude (next session): read analytics + sales, update ledger and experiments, decide build/kill.
