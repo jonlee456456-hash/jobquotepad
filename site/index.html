@@ -138,7 +138,7 @@ Lic. #HM-40211</textarea></label>
 </section>
 </main>
 <section class="guide">
-  <p id="pro" hidden><a class="cta" href="pro.html">Pro: logo, saved price list, quote to invoice — $19 once</a></p>
+  <p><a class="cta" href="pro.html">Coming soon: Pro with your logo, saved price list, quote to invoice — join the waitlist</a></p>
   <h2>How to write a job quote customers say yes to</h2>
   <p>Split labour from materials so the customer sees where the money goes. Mark up materials to cover pickup time and returns; 10–20% is common. Put a validity window on the quote so material price changes don't eat your margin. Ask for a deposit on larger jobs, and state what happens if the scope changes.</p>
   <h3>Is it really free?</h3><p>Yes. No account, no trial, no card. Quotes are saved in your browser on this device only.</p>
@@ -162,7 +162,6 @@ const samples={
 const sample=samples[document.documentElement.dataset.trade]||samples.handyman;
 let items=sample.map(x=>({...x}));
 const CFG=window.JQP||{};
-if(CFG.proUrl)$('pro').hidden=false;
 if(CFG.cfToken){const s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon=JSON.stringify({token:CFG.cfToken});document.body.append(s)}
 const fields=['biz','bizinfo','cust','qno','addr','date','valid','markup','tax','dep','cur','notes'];
 
