@@ -27,6 +27,7 @@ provider's dashboard — never in this repo, never in logs. This file lists *whe
 ## Checks
 
 - 2026-11-29 — Site up (pages 200). Couldn't read Search Console, Gumroad or Cloudflare: app browser signed out of all three. Under 1 day since launch.
+- 2026-12-01 — Site up. GitHub `monitor`: 12 runs, 0 failures. `deploy`: last run success (2 early failures were before Pages was switched on). Dashboards still signed out in app browser — numbers not read.
 
 ## Decisions
 
